@@ -3,9 +3,10 @@ package matrius;
 import java.util.Scanner;
 
 public class MetodesMatrius {
+	
+	static Scanner sc = new Scanner(System.in);
 
-	public static void main(String[] args) {
-		
+	public static void main(String[] args) {		
 		
 		int[][] mat = new int[5][5];
 		
@@ -30,7 +31,6 @@ public class MetodesMatrius {
 	}
 	
 	public static void omplirMatriu(int[][] mat) {
-		Scanner sc = new Scanner(System.in);
 		for (int i = 0; i < mat.length; i++) {
 			for (int j = 0; j < mat[0].length; j++) {
 				mat[i][j] = sc.nextInt();
