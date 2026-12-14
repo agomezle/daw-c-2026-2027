@@ -20,8 +20,8 @@ public class MaximDeMatriu {
 
 			int max = Integer.MIN_VALUE;
 
-			int fila = sc.nextInt();
-			int columna = sc.nextInt();
+			int fila = 0;
+			int columna = 0;
 
 			for (int j = 0; j < mat.length; j++) {
 				for (int k = 0; k < mat[0].length; k++) {
