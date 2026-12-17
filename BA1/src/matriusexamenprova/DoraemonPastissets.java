@@ -41,7 +41,10 @@ public class DoraemonPastissets {
 		for (int j = posColumna + 1; j < m; j++) {
 			dreta = dreta + mat[posFila][j];
 		}
-
+		
+		/* També podeu recórrer d'altres formes les direccions per fer menys bucles,
+		 * depèn com ho feu, recorder que necessitareu comprovar
+		 * que no us sortiu (funció esticFora()) */
 		
 		int maxim = mat[posFila][posColumna]; // Posició inicial
 		String sortida = "NO SORTIR"; // Si la posició inicial ens dona més punts, no sortim
